@@ -5,7 +5,7 @@ Welcome to the Tumi-Mundo-interactive-functionality wiki!
 In deze repository doorloop ik de development lifecycle.
 
 *  [Analyseren 🧐](https://github.com/latoyaln/user-experience-enhanced-tumi-mundo/wiki/1.-Analyseren)
-*  [Ontwerpen ✏️](https://github.com/latoyaln/user-experience-enhanced-tumi-mundoy/wiki/2.-Ontwerpen)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/user-experience-enhanced-tumi-mundo/wiki/2.-Ontwerpen)
 *  [Bouwen 🔧](https://github.com/latoyaln/user-experience-enhanced-tumi-mundo/wiki/3.-Bouwen)
 *  [Integreren 📤](https://github.com/latoyaln/user-experience-enhanced-tumi-mundo/wiki/4.-Integreren)
 *  [Testen 🔬](https://github.com/latoyaln/user-experience-enhanced-tumi-mundo/wiki/5.-Testen)
